@@ -1,3 +1,5 @@
+
+
 # Dream PHP
 
 A dream theme for [Brackets](http://brackets.io/) that simulates PHP coloring scheme of Dreamweaver.
@@ -16,7 +18,7 @@ You may download and install this extension in one of three ways. Using Extensio
 ### Install from URL
 
 - Open the the **Extension Manager** from the **File** menu.
-- Click on **Install form URL...**
+- Click on **Install from URL...**
 - Copy and paste following URL in the text field: https://github.com/cithukyaw/DreamPHP
 - Click **Install**.
 
